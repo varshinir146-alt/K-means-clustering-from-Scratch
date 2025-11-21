@@ -1,0 +1,20 @@
+Iris K-Means clustering analysis
+=================================
+
+Experimented k values: [2, 3, 4, 5, 6]
+WCSS per k: [222.36170496502308, 140.0327527742865, 114.55684421262919, 103.61606473487709, 80.87454848970138]
+Silhouette scores per k (2..6): [0.5817500491982808, 0.4630420362927048, 0.41511334907493763, 0.39282439879083825, 0.33650883691913264]
+Chosen k (by max silhouette): 2
+
+Cluster -> true-label counts (labels 0=setosa,1=versicolor,2=virginica):
+  Cluster 0: [0, 50, 50]
+  Cluster 1: [50, 0, 0]
+
+Interpretation:
+The chosen k groups points that mostly align with species; setosa is usually perfectly separated.
+Versicolor and virginica may mix depending on the clustering boundaries. Silhouette score was used
+to select the k with best average cluster separation.
+
+Notes:
+- Algorithm implemented uses NumPy only for core K-Means logic.
+- PCA was used to reduce to 2 dimensions for plotting.
